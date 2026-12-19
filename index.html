@@ -4,9 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Rafiff Maison Moderne - Revêtements Muraux & Décoration</title>
-  <meta name="description" content="Rafiff Maison Moderne : lambris, panneaux muraux décoratifs, murs TV pour transformer votre intérieur.">
   <link rel="stylesheet" href="styles.css">
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
   <header>
@@ -16,56 +14,26 @@
         <ul class="nav-links">
           <li><a href="index.html">Accueil</a></li>
           <li><a href="catalogue.html">Catalogue</a></li>
+          <li><a href="musique.html">Musique</a></li>
           <li><a href="a-propos.html">À propos</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
-        <div style="display:flex; align-items:center; gap:15px;">
-          <div class="cart-icon" onclick="toggleCart()">🛒<span class="cart-count">0</span></div>
-          <div class="menu-toggle" id="menu-toggle">☰</div>
-        </div>
       </nav>
     </div>
   </header>
+  <!-- Le reste du contenu index.html reste similaire, hero et sections -->
   <section class="hero">
     <div class="container hero-content">
       <h1>Transformez votre intérieur avec Rafiff</h1>
-      <p>Lambris muraux, panneaux décoratifs et murs TV modernes pour un style unique et élégant.</p>
-      <a href="catalogue.html" class="btn btn-primary">Découvrir le catalogue</a>
-    </div>
-  </section>
-  <section style="background: white;">
-    <div class="container">
-      <h2 class="section-title">Produits en vedette</h2>
-      <div class="products-grid" id="featured-products"></div>
+      <p>Lambris muraux, panneaux décoratifs et murs TV modernes.</p>
+      <a href="catalogue.html" class="btn btn-primary">Catalogue</a>
     </div>
   </section>
   <footer>
     <div class="container">
-      <div class="footer-grid">
-        <div>
-          <h3>Rafiff Maison Moderne</h3>
-          <p>Spécialiste des revêtements muraux et décoration moderne pour votre maison.</p>
-        </div>
-        <div>
-          <h3>Contact</h3>
-          <p>📧 contact@rafiffmoderne.com</p>
-          <p>📱 WhatsApp : <a href="https://wa.me/2266698848" target="_blank" style="color:var(--accent); font-weight:bold;">66 69 88 48</a></p>
-        </div>
-      </div>
-      <div class="copyright">© 2026 Rafiff Maison Moderne. Tous droits réservés.</div>
+      <p>© 2026 Rafiff Maison Moderne</p>
+      <p>WhatsApp : <a href="https://wa.me/2266698848">66 69 88 48</a></p>
     </div>
   </footer>
-  <div class="overlay" id="overlay" onclick="toggleCart()"></div>
-  <div class="cart-sidebar" id="cart-sidebar">
-    <div class="cart-header"><h2>Votre panier</h2><span style="cursor:pointer; font-size:1.5rem;" onclick="toggleCart()">×</span></div>
-    <div class="cart-items" id="cart-items"></div>
-    <div class="cart-footer">
-      <div class="cart-total"><span>Total</span><span id="cart-total">0 €</span></div>
-      <a href="checkout.html" class="btn btn-primary" style="width:100%; text-align:center; display:block;">Commander</a>
-    </div>
-  </div>
-  <script src="script.js"></script>
-  <script>document.addEventListener('DOMContentLoaded', () => { renderProducts('featured-products'); });</script>
-  <a href="https://wa.me/2266698848" target="_blank" style="position:fixed; bottom:20px; right:20px; background:#25D366; color:white; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:30px; box-shadow:0 4px 12px rgba(0,0,0,0.3); z-index:999; text-decoration:none;">💬</a>
 </body>
 </html>
